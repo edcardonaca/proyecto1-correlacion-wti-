@@ -161,7 +161,7 @@ Dashboard Power BI      →   Simulador interactivo what-if
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/edcardonaca/proyecto1-correlacion-wti-.git
+git clone https://github.com/edcardonaca/wti-portfolio-correlation
 cd proyecto1_correlacion
 
 # 2. Crear entorno virtual

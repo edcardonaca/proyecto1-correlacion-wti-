@@ -1,0 +1,45 @@
+{
+  "name": "Proyecto1_Correlacion_Theme",
+  "dataColors": [
+    "#534AB7",
+    "#7F77DD",
+    "#AFA9EC",
+    "#1D9E75",
+    "#5DCAA5",
+    "#D85A30",
+    "#F0997B",
+    "#888780",
+    "#B4B2A9"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#534AB7",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{ "value": "Segoe UI" }],
+        "fontSize": [{ "value": 11 }],
+        "color": [{ "solid": { "color": "#1A1A1A" } }]
+      }
+    },
+    "card": {
+      "*": {
+        "calloutValue": [{
+          "fontSize": [{ "value": 28 }],
+          "fontFamily": [{ "value": "Segoe UI" }],
+          "color": [{ "solid": { "color": "#534AB7" } }]
+        }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#534AB7" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#534AB7" } } }]
+      }
+    }
+  }
+}

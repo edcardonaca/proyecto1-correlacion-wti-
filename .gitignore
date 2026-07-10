@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos generados (no subir al repo)
+data/precios_crudos.csv
+data/retornos_logaritmicos.csv
+
+# Outputs (se regeneran con los scripts)
+outputs/*.png
+outputs/*.csv
+outputs/*.pdf
+
+# Power BI
+*.pbix
+
+# OS
+.DS_Store
+Thumbs.db

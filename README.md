@@ -24,7 +24,16 @@
 | **Análisis Profundo** | Tabla detallada · Heatmap cruzado · Scatter · Regresión OLS |
 | **Simulador de Impacto** | Slider WTI · Impacto dinámico por activo · Correlación rolling 90d |
 
-> Las imágenes del dashboard se encuentran en [`docs/screenshots/`](docs/screenshots/)
+### 📊 Vista del Dashboard
+
+#### Página 1 — Resumen Ejecutivo
+![Resumen Ejecutivo](docs/screenshots/screenshot_p1_resumen.png)
+
+#### Página 2 — Análisis Profundo
+![Análisis Profundo](docs/screenshots/screenshot_p2_analisis.png)
+
+#### Página 3 — Simulador de Impacto
+![Simulador de Impacto](docs/screenshots/screenshot_p3_simulador.png)
 
 ---
 
@@ -152,7 +161,7 @@ Dashboard Power BI      →   Simulador interactivo what-if
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/TU_USUARIO/proyecto1_correlacion.git
+git clone https://github.com/edcardonaca/proyecto1-correlacion-wti-.git
 cd proyecto1_correlacion
 
 # 2. Crear entorno virtual
@@ -216,9 +225,9 @@ Los resultados se guardan en `/data/` y `/outputs/`.
 
 ## Autor
 
-**[Tu nombre]**  
+**Edwin Cardona**  
 Data Analyst · Análisis financiero cuantitativo  
-[LinkedIn](https://linkedin.com/in/tu-perfil) · [Portafolio](https://tu-portafolio.com)
+[LinkedIn](https://www.linkedin.com/in/edwin-cardona-982386177/) 
 
 ---
 
